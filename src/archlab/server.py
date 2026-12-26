@@ -16,6 +16,9 @@ from __future__ import annotations
 # The page and the server exchange JSON.
 import json
 
+# Windows treats a port that is taken in its own way.
+import os
+
 # The worker runs beside the web server.
 import threading
 
@@ -367,13 +370,21 @@ class Handler(BaseHTTPRequestHandler):
         """Stay silent."""
 
 
+# The standard server lets two programs share one port on Windows, and then nobody knows who answers.
+class LocalServer(ThreadingHTTPServer):
+    """A web server that refuses a port which is already taken."""
+
+    # On macOS and Linux this setting only allows a quick restart, so it stays on there.
+    allow_reuse_address = os.name != "nt"
+
+
 # Split from the endless loop, so that a test can start and stop it.
 def serve(port: int, lab: Lab) -> ThreadingHTTPServer:
     """Return a server that listens on this computer only."""
     # A new class per server, so that two labs never share a state.
     handler = type("LabHandler", (Handler,), {"lab": lab})
     # 127.0.0.1 keeps the lab invisible for the network.
-    return ThreadingHTTPServer(("127.0.0.1", port), handler)
+    return LocalServer(("127.0.0.1", port), handler)
 
 
 # Runs in a thread that ends with the program.

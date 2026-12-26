@@ -260,6 +260,15 @@ def test_bad_requests_are_refused(client: Client, path: str, body: Any, headers:
     assert client.call("GET", "/api/state")[1]["orders"] == 0
 
 
+# Two labs on one port would mix their orders.
+def test_a_taken_port_is_refused(client: Client) -> None:
+    """The second server on the same port fails at once."""
+    # The error of the system differs, but its class does not.
+    with pytest.raises(OSError):
+        # The port of the first server.
+        serve(client.port, Lab())
+
+
 # The page is part of the package.
 def test_the_page_and_its_files_are_served(client: Client) -> None:
     """The three files arrive; a path outside the folder does not."""

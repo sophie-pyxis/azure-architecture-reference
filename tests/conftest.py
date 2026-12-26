@@ -95,6 +95,10 @@ class Azurite:
 @pytest.fixture(scope="session")
 def azurite(tmp_path_factory: pytest.TempPathFactory) -> Iterator[Azurite]:
     """Run Azurite on this computer, or skip the test with the reason."""
+    # On Windows npm starts Azurite through a script, and stopping the script leaves the emulator running.
+    if os.name == "nt":
+        # The CI runs these tests on Linux.
+        pytest.skip("Azurite is started only on macOS and Linux.")
     # A path from the reader wins over the search.
     program = os.environ.get("AZURITE_BIN") or shutil.which("azurite")
     # Most readers do not have it.
