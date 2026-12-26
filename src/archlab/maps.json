@@ -1,0 +1,55 @@
+{
+  "data platform": {
+    "publisher": "release",
+    "parts": [
+      {"name": "identity", "role": "says who is calling", "azure": "Microsoft Entra ID", "aws": "IAM", "gcp": "Cloud IAM", "needs": [], "uses": [], "pinned": false},
+      {"name": "private names", "role": "finds private addresses", "azure": "Azure Private DNS", "aws": "Route 53 private zones", "gcp": "Cloud DNS private zones", "needs": [], "uses": [], "pinned": false},
+      {"name": "lake", "role": "keeps the files", "azure": "ADLS Gen2", "aws": "Amazon S3", "gcp": "Cloud Storage", "needs": ["identity", "private names"], "uses": [], "pinned": false},
+      {"name": "release", "role": "publishes the transformations", "azure": "Azure DevOps", "aws": "AWS CodePipeline", "gcp": "Cloud Build", "needs": ["identity"], "uses": [], "pinned": false},
+      {"name": "catalog", "role": "knows the tables and the grants", "azure": "Unity Catalog", "aws": "AWS Glue Data Catalog", "gcp": "Knowledge Catalog", "needs": ["identity"], "uses": [], "pinned": false},
+      {"name": "jobs", "role": "transform the data", "azure": "Azure Databricks", "aws": "Databricks on AWS", "gcp": "Databricks on Google Cloud", "needs": ["lake", "catalog"], "uses": ["release"], "pinned": true},
+      {"name": "gold tables", "role": "hold one definition per metric", "azure": "Delta tables", "aws": "Delta or Iceberg tables", "gcp": "Delta or Iceberg tables", "needs": ["lake", "catalog"], "uses": ["jobs"], "pinned": false},
+      {"name": "reports", "role": "show the numbers", "azure": "Power BI", "aws": "Amazon Quick Sight", "gcp": "Looker", "needs": ["gold tables"], "uses": [], "pinned": false}
+    ]
+  },
+  "machine learning": {
+    "publisher": "model registry",
+    "parts": [
+      {"name": "identity", "role": "says who is calling", "azure": "Microsoft Entra ID", "aws": "IAM", "gcp": "Cloud IAM", "needs": [], "uses": [], "pinned": false},
+      {"name": "private names", "role": "finds private addresses", "azure": "Azure Private DNS", "aws": "Route 53 private zones", "gcp": "Cloud DNS private zones", "needs": [], "uses": [], "pinned": false},
+      {"name": "lake", "role": "keeps the files", "azure": "ADLS Gen2", "aws": "Amazon S3", "gcp": "Cloud Storage", "needs": ["identity", "private names"], "uses": [], "pinned": false},
+      {"name": "model registry", "role": "names the model in use", "azure": "Azure ML registry or MLflow", "aws": "SageMaker AI Model Registry", "gcp": "Gemini platform Model Registry", "needs": ["identity"], "uses": [], "pinned": false},
+      {"name": "scoring job", "role": "scores every customer", "azure": "Azure ML batch job", "aws": "SageMaker AI batch transform", "gcp": "Gemini platform batch inference", "needs": ["lake"], "uses": ["model registry"], "pinned": true},
+      {"name": "score table", "role": "keeps the last scores", "azure": "Delta table", "aws": "DynamoDB or Aurora", "gcp": "Bigtable or AlloyDB", "needs": ["lake"], "uses": ["scoring job"], "pinned": false},
+      {"name": "campaign", "role": "reads the table", "azure": "any application", "aws": "any application", "gcp": "any application", "needs": ["score table"], "uses": [], "pinned": false},
+      {"name": "endpoint", "role": "scores on request", "azure": "Azure ML online endpoint", "aws": "SageMaker AI endpoint", "gcp": "Gemini platform endpoint", "needs": ["identity"], "uses": ["model registry"], "pinned": true},
+      {"name": "live screen", "role": "asks the endpoint", "azure": "any application", "aws": "any application", "gcp": "any application", "needs": ["endpoint"], "uses": [], "pinned": false}
+    ]
+  },
+  "web application": {
+    "publisher": "release",
+    "parts": [
+      {"name": "identity", "role": "says who is calling", "azure": "Microsoft Entra ID", "aws": "IAM", "gcp": "Cloud IAM", "needs": [], "uses": [], "pinned": false},
+      {"name": "private names", "role": "finds private addresses", "azure": "Azure Private DNS", "aws": "Route 53 private zones", "gcp": "Cloud DNS private zones", "needs": [], "uses": [], "pinned": false},
+      {"name": "release", "role": "publishes the image", "azure": "Azure Container Registry", "aws": "Amazon ECR", "gcp": "Artifact Registry", "needs": ["identity"], "uses": [], "pinned": false},
+      {"name": "database", "role": "keeps orders and outbox", "azure": "PostgreSQL flexible server", "aws": "RDS for PostgreSQL", "gcp": "Cloud SQL for PostgreSQL", "needs": ["private names"], "uses": [], "pinned": true},
+      {"name": "queue", "role": "keeps work for later", "azure": "Service Bus", "aws": "Amazon SQS", "gcp": "Pub/Sub", "needs": ["identity", "private names"], "uses": [], "pinned": false},
+      {"name": "api", "role": "accepts orders", "azure": "Container Apps", "aws": "ECS on Fargate", "gcp": "Cloud Run", "needs": ["identity", "database"], "uses": ["queue", "release"], "pinned": false},
+      {"name": "worker", "role": "charges the card", "azure": "Container Apps job", "aws": "ECS task", "gcp": "Cloud Run worker pool", "needs": ["queue", "database"], "uses": ["release"], "pinned": false},
+      {"name": "page", "role": "takes the order", "azure": "Azure Front Door", "aws": "Amazon CloudFront", "gcp": "Cloud CDN", "needs": [], "uses": ["api", "worker"], "pinned": false}
+    ]
+  },
+  "business intelligence": {
+    "publisher": "definition",
+    "parts": [
+      {"name": "identity", "role": "says who is calling", "azure": "Microsoft Entra ID", "aws": "IAM", "gcp": "Cloud IAM", "needs": [], "uses": [], "pinned": false},
+      {"name": "private names", "role": "finds private addresses", "azure": "Azure Private DNS", "aws": "Route 53 private zones", "gcp": "Cloud DNS private zones", "needs": [], "uses": [], "pinned": false},
+      {"name": "warehouse", "role": "calculates the numbers", "azure": "Databricks SQL warehouse", "aws": "Amazon Redshift", "gcp": "BigQuery", "needs": ["identity", "private names"], "uses": [], "pinned": true},
+      {"name": "capacity", "role": "runs the reports", "azure": "Microsoft Fabric capacity", "aws": "Quick Sight SPICE capacity", "gcp": "Looker instance", "needs": ["identity"], "uses": [], "pinned": false},
+      {"name": "definition", "role": "says what revenue is", "azure": "Power BI semantic model", "aws": "Quick Sight dataset", "gcp": "LookML model", "needs": ["capacity"], "uses": [], "pinned": false},
+      {"name": "imported copy", "role": "answers from the last refresh", "azure": "Import mode", "aws": "SPICE", "gcp": "BigQuery BI Engine or a PDT", "needs": ["definition"], "uses": ["warehouse"], "pinned": false},
+      {"name": "board report", "role": "is read once a month", "azure": "Power BI report", "aws": "Quick Sight dashboard", "gcp": "Looker dashboard", "needs": ["imported copy"], "uses": [], "pinned": false},
+      {"name": "live report", "role": "asks on every click", "azure": "DirectQuery report", "aws": "direct query dashboard", "gcp": "Looker Explore", "needs": ["definition", "warehouse"], "uses": [], "pinned": false}
+    ]
+  }
+}

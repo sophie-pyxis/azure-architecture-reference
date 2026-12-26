@@ -1,0 +1,52 @@
+/* The look of the lab page. */
+/* Who loads it: index.html. What it gives: a dark page that works on a phone and on a desktop. */
+/* main -> section -> .row (buttons) | .flow (numbers) | .faults (switches) | #log (events) */
+
+/* The same colours as the figures, so that a reader recognises the parts. */
+:root { --bg: #0b0d0e; --panel: #14181b; --line: #2a3036; --ink: #f2f4f3; --soft: #b9c3ca; --mint: #6ee7b7; --amber: #fcd34d; --rose: #fda4af; }
+/* Padding stays inside the width, so nothing grows by surprise. */
+* { box-sizing: border-box; }
+/* Light text on dark needs a generous size and line height. */
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+/* One column that stays readable on a wide screen. */
+main { width: min(100% - 2rem, 62rem); margin: 0 auto 4rem; }
+/* The title scales with the screen. */
+h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.15; margin: 2.5rem 0 .8rem; text-wrap: balance; }
+/* The steps are easy to find while scrolling. */
+h2 { font-size: 1.3rem; margin: 2.4rem 0 .9rem; padding-left: .8rem; border-left: 4px solid var(--mint); }
+/* Secondary words are softer, but still easy to read. */
+.lead, small, .faults span, #message { color: var(--soft); }
+/* Buttons wrap to the next line on a phone. */
+.row { display: flex; flex-wrap: wrap; gap: .8rem; }
+/* 44 pixels are enough for a thumb. */
+button { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid #5a6b78; border-radius: .7rem; padding: .6rem 1.1rem; min-height: 44px; cursor: pointer; }
+/* The first thing to press looks like it. */
+button.main { background: var(--mint); border-color: var(--mint); color: #06281c; font-weight: 700; }
+/* A visible focus ring for keyboard users. */
+:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+/* The numbers stand in the order in which an order travels. */
+.flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: .9rem; }
+/* Each step is a card. */
+.flow li { background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; padding: 1rem; transition: border-color .3s, box-shadow .3s; }
+/* Digits of equal width do not jump while they count. */
+.flow strong { display: block; font-size: 2.2rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+/* Work is waiting here. */
+.flow li.busy { border-color: var(--amber); box-shadow: 0 0 1.4rem rgb(252 211 77 / .18); }
+/* This part is off or needs a person. */
+.flow li.off { border-color: var(--rose); box-shadow: 0 0 1.4rem rgb(253 164 175 / .22); }
+/* The promise of the page, always in sight under the numbers. */
+.verdict { margin-top: 1rem; padding: .8rem 1rem; border-radius: .8rem; border: 1px solid var(--mint); background: #12241d; }
+/* The promise was broken; the words change too. */
+.verdict.bad { border-color: var(--rose); background: #2a1519; }
+/* Two switches side by side when there is room. */
+.faults { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .9rem; margin-bottom: 1rem; }
+/* The whole card is the switch. */
+.faults label { background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; padding: 1rem; cursor: pointer; }
+/* The effect stands under the name. */
+.faults span { display: block; margin-top: .2rem; }
+/* A box that is easy to hit. */
+input { width: 1.2rem; height: 1.2rem; accent-color: var(--rose); vertical-align: -.2rem; }
+/* The newest line comes first. */
+#log { padding-left: 1.4rem; color: var(--soft); min-height: 8rem; }
+/* Readers who ask for less motion get none. */
+@media (prefers-reduced-motion: reduce) { .flow li { transition: none; } }
