@@ -1,0 +1,104 @@
+# Describes the project, its packages and its tools in one file.
+# Who reads it: pip, ruff, mypy and pytest. What it gives: the same settings for everybody.
+
+# How the package is built.
+[build-system]
+# Pinned in requirements.lock too, because the build is part of the result.
+requires = ["setuptools>=80"]
+# The standard way to call setuptools.
+build-backend = "setuptools.build_meta"
+
+# What the project is.
+[project]
+# The name of the repository.
+name = "azure-architecture-reference"
+# Raised with each change of the results.
+version = "1.0.0"
+# Shown by pip.
+description = "Four cloud architectures as small labs that you can break on purpose"
+# The front page of the repository.
+readme = "README.md"
+# The oldest version that the CI tests.
+requires-python = ">=3.12"
+# Same licence as the file LICENSE.
+license = "MIT"
+# The author of the study.
+authors = [{ name = "Sophie Pyxis" }]
+# Empty on purpose: the labs need only the standard library.
+dependencies = []
+
+# Everything that is needed to test, not to run.
+[project.optional-dependencies]
+# One group is enough for a small project.
+dev = [
+  # The official library for S3 and SQS.
+  "boto3>=1.43",
+  # The official library for Blob Storage.
+  "azure-storage-blob>=12.28",
+  # The official library for Queue Storage.
+  "azure-storage-queue>=12.15",
+  # The web server under the emulator below.
+  "flask>=3.1",
+  # The emulator refuses to start without it.
+  "flask-cors>=6",
+  # Emulates S3 and SQS; its "server" extra brings forty more packages that we do not use.
+  "moto>=5.2",
+  # Finds wrong types before the code runs.
+  "mypy>=2",
+  # Runs the tests.
+  "pytest>=9",
+  # Checks style and format.
+  "ruff>=0.15",
+]
+
+# Where setuptools finds the package.
+[tool.setuptools.packages.find]
+# The src layout stops tests from importing files that were not installed.
+where = ["src"]
+
+# Files that are not Python but belong to the package.
+[tool.setuptools.package-data]
+# The page of the web lab and the map of the four architectures.
+archlab = ["maps.json", "web/*"]
+
+# Style and format.
+[tool.ruff]
+# Long enough for a table row, short enough for a laptop.
+line-length = 120
+
+# Which mistakes the linter looks for.
+[tool.ruff.lint]
+# Errors, names, imports, modern syntax, likely bugs, simpler code, useless code and returns.
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]
+
+# Three places where a rule does not fit.
+[tool.ruff.lint.per-file-ignores]
+# Lines of HTML are harder to read when they are cut inside a tag.
+"tools/page.py" = ["E501"]
+# The tools folder is added to the path before the imports.
+"tests/test_*.py" = ["E402"]
+# The version check runs before anything is installed, to give a clear message.
+"tasks.py" = ["UP036"]
+
+# Types, checked by mypy.
+[tool.mypy]
+# Every function must say what it takes and returns.
+strict = true
+# Tools and tests are code as well.
+files = ["src", "tools", "tests", "tasks.py"]
+# A list works on every system; a colon does not work on Windows.
+mypy_path = ["src", "tools"]
+
+# These libraries publish no types.
+[[tool.mypy.overrides]]
+# Only the ones that lack them, so that other mistakes stay visible.
+module = ["boto3.*", "botocore.*", "moto.*"]
+# Treated as "any" instead of as an error.
+ignore_missing_imports = true
+
+# Tests, run by pytest.
+[tool.pytest.ini_options]
+# Pytest looks nowhere else.
+testpaths = ["tests"]
+# A test that prints a warning shows a problem early, but only our own warnings count.
+addopts = "-ra"

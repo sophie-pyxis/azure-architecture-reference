@@ -1,0 +1,4 @@
+# The same bytes on every system, because tests compare files.
+* text=auto eol=lf
+# Written by tools/build_docs.py, so reviews may fold it.
+docs/index.html linguist-generated=true

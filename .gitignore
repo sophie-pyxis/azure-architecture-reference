@@ -1,1 +1,14 @@
+# Left behind by macOS.
 .DS_Store
+# The private environment of tasks.py.
+.venv/
+# Compiled files.
+__pycache__/
+# Written by pip when it links the project.
+*.egg-info/
+# Caches of the tools.
+.pytest_cache/
+# Linter.
+.ruff_cache/
+# Types.
+.mypy_cache/
