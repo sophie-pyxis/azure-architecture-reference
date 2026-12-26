@@ -1,1 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-12 -12 884 321" width="884" height="321" role="img" aria-label="Start from the question, not from the service" font-size="13" style="font-family:Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif"><title>Start from the question, not from the service</title><style>.n{animation:wave 5.2s ease-in-out calc(var(--i)*210ms) infinite}.grow,.grow-y,.draw,.sweep,.fade,.pop{animation:breathe 3.6s ease-in-out infinite}@keyframes wave{0%,70%,100%{opacity:1}35%{opacity:.72}}@keyframes breathe{0%,100%{opacity:1}50%{opacity:.7}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.pl{display:none}}</style><rect x="-12" y="-12" width="884" height="321" rx="16" fill="#0f1419"/><defs><marker id="ah-k" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.2L10 5L0 8.8L2.6 5Z" fill="#a9bdd3"/></marker></defs><text class="ti" x="24" y="26" font-size="16" font-weight="650" fill="#e6edf3">Start from the question, not from the service</text><g class="n" style="--i:0" data-id="o0" data-seq="0" tabindex="0"><rect x="24" y="64" width="192.5" height="153" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#338ced" stroke-width="1.3"/><rect x="24" y="64" width="192.5" height="6" rx="3" fill="#338ced"/><text x="40" y="94" font-size="12" font-weight="700" fill="#338ced">Scenario 1</text><text class="lb" x="40" y="116" text-anchor="start" font-size="14" font-weight="600" fill="#e6edf3">Data platform</text><circle cx="44" cy="137" r="3" fill="#338ced"/><text class="lb" x="54" y="141" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">One governed copy</text><circle cx="44" cy="159" r="3" fill="#338ced"/><text class="lb" x="54" y="163" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">Open format</text></g><g class="n" style="--i:1" data-id="o1" data-seq="1" tabindex="0"><rect x="230.5" y="64" width="192.5" height="153" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#e76624" stroke-width="1.3"/><rect x="230.5" y="64" width="192.5" height="6" rx="3" fill="#e76624"/><text x="246.5" y="94" font-size="12" font-weight="700" fill="#e76624">Scenario 2</text><text class="lb" x="246.5" y="116" text-anchor="start" font-size="14" font-weight="600" fill="#e6edf3">Machine learning</text><circle cx="250.5" cy="137" r="3" fill="#e76624"/><text class="lb" x="260.5" y="141" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">Batch first</text><circle cx="250.5" cy="159" r="3" fill="#e76624"/><text class="lb" x="260.5" y="163" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">Endpoint when latency</text><text class="lb" x="260.5" y="179" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">needs it</text></g><g class="n" style="--i:2" data-id="o2" data-seq="2" tabindex="0"><rect x="437" y="64" width="192.5" height="153" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#00a888" stroke-width="1.3"/><rect x="437" y="64" width="192.5" height="6" rx="3" fill="#00a888"/><text x="453" y="94" font-size="12" font-weight="700" fill="#00a888">Scenario 3</text><text class="lb" x="453" y="116" text-anchor="start" font-size="14" font-weight="600" fill="#e6edf3">Web application</text><circle cx="457" cy="137" r="3" fill="#00a888"/><text class="lb" x="467" y="141" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">Managed containers</text><circle cx="457" cy="159" r="3" fill="#00a888"/><text class="lb" x="467" y="163" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">A queue for slow work</text></g><g class="n" style="--i:3" data-id="o3" data-seq="3" tabindex="0"><rect x="643.5" y="64" width="192.5" height="153" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#d28e05" stroke-width="1.3"/><rect x="643.5" y="64" width="192.5" height="6" rx="3" fill="#d28e05"/><text x="659.5" y="94" font-size="12" font-weight="700" fill="#d28e05">Scenario 4</text><text class="lb" x="659.5" y="116" text-anchor="start" font-size="14" font-weight="600" fill="#e6edf3">Business intelligence</text><circle cx="663.5" cy="137" r="3" fill="#d28e05"/><text class="lb" x="673.5" y="141" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">One definition per metric</text><circle cx="663.5" cy="159" r="3" fill="#d28e05"/><text class="lb" x="673.5" y="163" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">Capacity by</text><text class="lb" x="673.5" y="179" text-anchor="start" font-size="12" font-weight="600" fill="#e6edf3">measurement</text></g><g class="key"><line x1="24" y1="243.0" x2="836.0" y2="243.0" stroke="#5a6b82" stroke-opacity="0.6"/><text class="ky" x="24" y="263.0" font-size="12" fill="#9aa8ba"><tspan font-weight="700" fill="#b3c1d1">How to read · Options:</tspan> one column per scenario, with the decision it turns on.</text><text class="ky" x="24" y="279.8" font-size="12" fill="#9aa8ba"><tspan font-weight="700" fill="#b3c1d1">Shows:</tspan> the four scenarios and the decision in each.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 644" width="760" role="img" aria-labelledby="choose-t choose-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="choose-t">Four questions choose the architecture; the fifth answer is to build nothing yet</title>
+<desc id="choose-d">Four yes or no questions, each with the architecture that answers it</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="644" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Four questions choose the architecture; the fifth answer is to build nothing yet</text>
+<g transform="translate(0 54)">
+<path d="M310 32L450 32" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(450 32) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-0.00s" repeatCount="indefinite" path="M310 32L450 32"/></circle>
+<path d="M310 148L450 148" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(450 148) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-0.40s" repeatCount="indefinite" path="M310 148L450 148"/></circle>
+<path d="M175 64L175 116" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 116) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M175 64L175 116"/></circle>
+<path d="M310 264L450 264" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(450 264) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-1.20s" repeatCount="indefinite" path="M310 264L450 264"/></circle>
+<path d="M175 180L175 232" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 232) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M175 180L175 232"/></circle>
+<path d="M310 380L450 380" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(450 380) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-2.00s" repeatCount="indefinite" path="M310 380L450 380"/></circle>
+<path d="M175 296L175 348" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 348) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.40s" repeatCount="indefinite" path="M175 296L175 348"/></circle>
+<path d="M175 412L175 464" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 464) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.80s" repeatCount="indefinite" path="M175 412L175 464"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="40" y="0" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="0" width="270" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="46" y="10" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="60" y="36.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Do people only read numbers?</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="450" y="0" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="450" y="0" width="270" height="64" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="456" y="10" width="4" height="44" rx="2" fill="#facc15"/>
+</g>
+<text x="470" y="28" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">4. Business intelligence</text>
+<text x="470" y="47" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">one metric, one copy</text>
+<path transform="translate(689 10) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="40" y="116" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="116" width="270" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="46" y="126" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="60" y="152.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Do users write, now?</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="450" y="116" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="450" y="116" width="270" height="64" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="456" y="126" width="4" height="44" rx="2" fill="#c084fc"/>
+</g>
+<text x="470" y="144" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">3. Web application</text>
+<text x="470" y="163" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">database, queue, worker</text>
+<path transform="translate(689 126) scale(.85)" d="M3 4h18v16H3zM3 9h18M6 6.5h.01M9 6.5h.01" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="40" y="232" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="232" width="270" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="46" y="242" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="60" y="268.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Does a model decide?</text>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="450" y="232" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="450" y="232" width="270" height="64" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="456" y="242" width="4" height="44" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="470" y="260" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">2. Machine learning</text>
+<text x="470" y="279" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">a table of scores first</text>
+<path transform="translate(689 242) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="40" y="348" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="348" width="270" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="46" y="358" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="60" y="384.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Do several teams share data?</text>
+<g class="wave" style="animation-delay:3.6s">
+<rect x="450" y="348" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="450" y="348" width="270" height="64" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="456" y="358" width="4" height="44" rx="2" fill="#38bdf8"/>
+</g>
+<text x="470" y="376" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">1. Data platform</text>
+<text x="470" y="395" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">one lake, one log</text>
+<path transform="translate(689 358) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:4.05s">
+<rect x="40" y="464" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="464" width="270" height="64" rx="12" fill="#a1a1aa" fill-opacity="0.13" stroke="#a1a1aa" stroke-width="1.4"/>
+<rect x="46" y="474" width="4" height="44" rx="2" fill="#a1a1aa"/>
+</g>
+<text x="60" y="492" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">A script and a file</text>
+<text x="60" y="511" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">come back when it hurts</text>
+<path transform="translate(279 474) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="362.885" y="7" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="21.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="362.885" y="123" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="137.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="182" y="80" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="195.41" y="94.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="362.885" y="239" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="253.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="182" y="196" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="195.41" y="210.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="362.885" y="355" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="369.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="182" y="312" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="195.41" y="326.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="182" y="428" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="195.41" y="442.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+</g>
+<line x1="20" y1="608" x2="740" y2="608" stroke="#2a3036"/>
+<text x="20" y="628" font-size="13" fill="#b9c3ca">Decision. Start at the top. A yes goes right to the document; a no goes down to the next question.</text>
+</svg>

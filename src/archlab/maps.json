@@ -6,9 +6,9 @@
       {"name": "private names", "role": "finds private addresses", "azure": "Azure Private DNS", "aws": "Route 53 private zones", "gcp": "Cloud DNS private zones", "needs": [], "uses": [], "pinned": false},
       {"name": "lake", "role": "keeps the files", "azure": "ADLS Gen2", "aws": "Amazon S3", "gcp": "Cloud Storage", "needs": ["identity", "private names"], "uses": [], "pinned": false},
       {"name": "release", "role": "publishes the transformations", "azure": "Azure DevOps", "aws": "AWS CodePipeline", "gcp": "Cloud Build", "needs": ["identity"], "uses": [], "pinned": false},
-      {"name": "catalog", "role": "knows the tables and the grants", "azure": "Unity Catalog", "aws": "AWS Glue Data Catalog", "gcp": "Knowledge Catalog", "needs": ["identity"], "uses": [], "pinned": false},
-      {"name": "jobs", "role": "transform the data", "azure": "Azure Databricks", "aws": "Databricks on AWS", "gcp": "Databricks on Google Cloud", "needs": ["lake", "catalog"], "uses": ["release"], "pinned": true},
-      {"name": "gold tables", "role": "hold one definition per metric", "azure": "Delta tables", "aws": "Delta or Iceberg tables", "gcp": "Delta or Iceberg tables", "needs": ["lake", "catalog"], "uses": ["jobs"], "pinned": false},
+      {"name": "catalogue", "role": "knows the tables and the grants", "azure": "Unity Catalog", "aws": "AWS Glue Data Catalog", "gcp": "Knowledge Catalog", "needs": ["identity"], "uses": [], "pinned": false},
+      {"name": "jobs", "role": "transform the data", "azure": "Azure Databricks", "aws": "Databricks on AWS", "gcp": "Databricks on Google Cloud", "needs": ["lake", "catalogue"], "uses": ["release"], "pinned": true},
+      {"name": "gold tables", "role": "hold one definition per metric", "azure": "Delta tables", "aws": "Delta or Iceberg tables", "gcp": "Delta or Iceberg tables", "needs": ["lake", "catalogue"], "uses": ["jobs"], "pinned": false},
       {"name": "reports", "role": "show the numbers", "azure": "Power BI", "aws": "Amazon Quick Sight", "gcp": "Looker", "needs": ["gold tables"], "uses": [], "pinned": false}
     ]
   },

@@ -14,6 +14,28 @@ const $ = (id) => document.getElementById(id);
 // The patience of a customer: thirty attempts, one second apart.
 const ATTEMPTS = 30;
 
+// English first; the choice of the reader is kept for the next visit.
+let language = localStorage.getItem("language") === "pt-BR" ? "pt-BR" : "en-GB";
+// Both sentences stand side by side, so nobody updates only one.
+const say = (english, portuguese) => (language === "pt-BR" ? portuguese : english);
+
+// Shows every fixed text in the chosen language.
+function translate() {
+  // Screen readers choose their voice by this value.
+  document.documentElement.lang = language;
+  // The Portuguese text is in data-pt; the English one is saved on the first visit.
+  for (const node of document.querySelectorAll("[data-pt]")) {
+    // The text of the file is English.
+    node.dataset.en ??= node.textContent;
+    // One of the two texts is on the screen.
+    node.textContent = say(node.dataset.en, node.dataset.pt);
+  }
+  // The button names the other language, in that language.
+  $("language").textContent = say("Português", "English");
+  // The voice of the button follows its word.
+  $("language").lang = say("pt-BR", "en-GB");
+}
+
 // The log shows the newest line first, and never more than twelve.
 function log(text) {
   // An element of its own for each line.
@@ -47,19 +69,19 @@ async function buy(key) {
       // The number is the same for every repetition.
       const { order } = await answer.json();
       // Tell the customer how long it took.
-      log(`Order ${order} accepted after ${attempt} attempt${attempt > 1 ? "s" : ""}.`);
+      log(say(`Order ${order} accepted. Attempts: ${attempt}.`, `Pedido ${order} aceito. Tentativas: ${attempt}.`));
       // The caller shows the number.
       return order;
     }
     // Any other refusal will not change by asking again.
     if (answer && answer.status !== 503) throw new Error((await answer.json()).error);
     // Honest words while the standby takes over.
-    $("message").textContent = `Not confirmed yet. Asking again with the same key (attempt ${attempt}).`;
+    $("message").textContent = say(`Not confirmed yet. Asking again with the same key (attempt ${attempt}).`, `Ainda sem confirmação. Tentando de novo com a mesma chave (tentativa ${attempt}).`);
     // A pause, or thirty customers would become a storm.
     await new Promise((done) => setTimeout(done, 1000));
   }
   // The customer must know that the result is open.
-  throw new Error("No answer after 30 attempts. The key is kept, so trying later is safe.");
+  throw new Error(say("No answer after 30 attempts. Look at the numbers before you buy again.", "Sem resposta após 30 tentativas. Confira os números antes de comprar de novo."));
 }
 
 // A button calls it with one or more keys.
@@ -69,7 +91,7 @@ async function order(keys) {
     // All at once, as real customers do.
     const numbers = await Promise.all(keys.map(buy));
     // A Set shows that two clicks gave one order.
-    $("message").textContent = `Accepted: order ${[...new Set(numbers)].join(", ")}. The payment follows.`;
+    $("message").textContent = say("Accepted: order ", "Aceito: pedido ") + [...new Set(numbers)].join(", ") + say(". The payment follows.", ". O pagamento vem depois.");
   // Refused, or out of patience.
   } catch (error) {
     // The words come from the server or from buy().
@@ -84,9 +106,9 @@ function draw(state) {
   // This one is a list.
   $("dead").textContent = state.dead.length;
   // Zero means that nobody can write now.
-  $("primary").textContent = state.primary ? `database in zone ${state.primary}` : "standby is taking over";
+  $("primary").textContent = state.primary ? say(`database in zone ${state.primary}`, `banco na zona ${state.primary}`) : say("standby is taking over", "a réplica está assumindo");
   // The death of a worker is visible only here.
-  $("deaths").textContent = state.deaths ? `${state.deaths} worker${state.deaths > 1 ? "s" : ""} died` : "no worker died";
+  $("deaths").textContent = state.deaths ? say(`workers that died: ${state.deaths}`, `workers que caíram: ${state.deaths}`) : say("no worker died", "nenhum worker caiu");
   // Colour repeats what the numbers say.
   const mark = (card, off, busy) => { $(card).className = off ? "off" : busy ? "busy" : ""; };
   // Off while there is no primary.
@@ -104,7 +126,7 @@ function draw(state) {
   // Work that is still on its way is not a fault.
   const open = state.orders - state.paid;
   // Words first, colour second.
-  $("verdict").textContent = broken ? "An order was charged twice." : `No order was charged twice. ${open} still to be paid.`;
+  $("verdict").textContent = broken ? say("An order was charged twice.", "Um pedido foi cobrado duas vezes.") : say(`No order was charged twice. Still to be paid: ${open}.`, `Nenhum pedido foi cobrado duas vezes. Ainda a pagar: ${open}.`);
   // Red only for a broken promise.
   $("verdict").className = broken ? "verdict bad" : "verdict";
   // The server decides the position of the switches.
@@ -120,7 +142,7 @@ async function watch() {
   // No answer from the server.
   } catch {
     // The usual reason is Ctrl+C in the terminal.
-    $("message").textContent = "The lab does not answer. Is it still running in the terminal?";
+    $("message").textContent = say("The lab does not answer. Is it still running in the terminal?", "O laboratório não responde. Ele ainda está rodando no terminal?");
   }
   // The next question starts after this answer, so they never pile up.
   setTimeout(watch, 500);
@@ -133,7 +155,7 @@ $("twice").addEventListener("click", () => {
   // Made once, used twice.
   const key = crypto.randomUUID();
   // Tell the reader what to look for.
-  log("Two clicks with one key.");
+  log(say("Two clicks with one key.", "Dois cliques com uma chave."));
   // Both requests leave at the same moment.
   order([key, key]);
 });
@@ -144,14 +166,14 @@ $("crash").addEventListener("click", async () => {
   // The answer is the state, but watch() will draw it soon.
   await post("/api/faults", { name: "crash" });
   // Without a waiting order there is nobody to kill.
-  log("The next worker will die after it charges the card.");
+  log(say("The next worker will die after it charges the card.", "O próximo worker vai cair depois de cobrar o cartão."));
 });
 // After the repair.
 $("redrive").addEventListener("click", async () => {
   // The number tells whether there was anything.
   const { sent } = await (await post("/api/redrive", {})).json();
   // Repair first, or they come back.
-  log(`${sent} dead letter${sent === 1 ? "" : "s"} sent again.`);
+  log(say(`Dead letters sent again: ${sent}.`, `Dead letters reenviadas: ${sent}.`));
 });
 // Every switch works in the same way.
 for (const box of document.querySelectorAll("[data-fault]")) {
@@ -162,8 +184,19 @@ for (const box of document.querySelectorAll("[data-fault]")) {
     // The server is the owner of the truth.
     draw(await (await post("/api/faults", { name: box.dataset.fault, on })).json());
     // The label is the name of the fault.
-    log(`${box.parentElement.querySelector("b").textContent}: ${on ? "on" : "off"}.`);
+    log(`${box.parentElement.querySelector("b").textContent}: ${on ? say("on", "ligado") : say("off", "desligado")}.`);
   });
 }
+// The switch changes the page without losing the state of the lab.
+$("language").addEventListener("click", () => {
+  // The other of the two languages.
+  language = say("pt-BR", "en-GB");
+  // Remembered for the next visit.
+  localStorage.setItem("language", language);
+  // The fixed texts change now; the numbers follow with the next state.
+  translate();
+});
+// The fixed texts in the chosen language.
+translate();
 // Start the loop.
 watch();

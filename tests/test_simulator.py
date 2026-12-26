@@ -90,13 +90,14 @@ def test_the_recovery_order_never_wastes_a_start() -> None:
 @pytest.mark.skipif(
     shutil.which("node") is None, reason="Node is not installed; it is needed only to compare the page."
 )
+# The test itself, for readers who have Node.
 def test_the_page_and_python_agree_on_every_combination() -> None:
     """Same states, same order and same count for every set of broken parts."""
     # The combinations, as Node will get them.
     cases = [
         # Name, broken parts, lost zone, wrong release.
         (name, list(off), zone, wrong)
-        # Four architectures.
+        # All four architectures.
         for name, parts in topology.MAPS.items()
         # From no broken part to all of them.
         for size in range(len(parts) + 1)

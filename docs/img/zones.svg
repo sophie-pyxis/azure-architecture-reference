@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="760" role="img" aria-labelledby="zones-t zones-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="zones-t">Three zones for the application save 0 requests; the standby database saves 2,100</title>
+<desc id="zones-d">Bars for three designs and two lost zones</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="452" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Three zones for the application save 0 requests; the standby database saves</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">2,100</text>
+<g transform="translate(0 78)">
+<text x="20" y="20" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">The zone with the database primary is lost</text>
+<text x="20" y="54" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">all in one zone</text>
+<rect class="breathe" x="290" y="38" width="360" height="22" rx="5" fill="#f87171" fill-opacity="0.85"/>
+<text x="658" y="54" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">3,000</text>
+<text x="20" y="88" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">app in three zones</text>
+<rect class="breathe" x="290" y="72" width="360" height="22" rx="5" fill="#f87171" fill-opacity="0.85"/>
+<text x="658" y="88" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">3,000</text>
+<text x="20" y="122" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">app in three zones, standby database</text>
+<rect class="breathe" x="290" y="106" width="108" height="22" rx="5" fill="#38bdf8" fill-opacity="0.85"/>
+<text x="406" y="122" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">900</text>
+<text x="20" y="168" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Another zone is lost</text>
+<text x="20" y="202" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">all in one zone</text>
+<rect class="breathe" x="290" y="186" width="2" height="22" rx="5" fill="#fb923c" fill-opacity="0.85"/>
+<text x="300" y="202" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0</text>
+<text x="20" y="236" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">app in three zones</text>
+<rect class="breathe" x="290" y="220" width="12" height="22" rx="5" fill="#fb923c" fill-opacity="0.85"/>
+<text x="310" y="236" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">100</text>
+<text x="20" y="270" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">app in three zones, standby database</text>
+<rect class="breathe" x="290" y="254" width="12" height="22" rx="5" fill="#fb923c" fill-opacity="0.85"/>
+<text x="310" y="270" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">100</text>
+<text x="20" y="312" font-size="14" font-weight="400" fill="#f2f4f3" text-anchor="start">With a retry under the same key nobody fails; the longest wait is 90 seconds.</text>
+</g>
+<line x1="20" y1="416" x2="740" y2="416" stroke="#2a3036"/>
+<text x="20" y="436" font-size="13" fill="#b9c3ca">Chart of results. Failed requests in ten minutes, ten per second, zone lost for five minutes. Shorter is better.</text>
+</svg>

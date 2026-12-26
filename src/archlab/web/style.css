@@ -20,6 +20,8 @@ h2 { font-size: 1.3rem; margin: 2.4rem 0 .9rem; padding-left: .8rem; border-left
 .row { display: flex; flex-wrap: wrap; gap: .8rem; }
 /* 44 pixels are enough for a thumb. */
 button { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid #5a6b78; border-radius: .7rem; padding: .6rem 1.1rem; min-height: 44px; cursor: pointer; }
+/* The switch of the language stays at the top right. */
+#language { float: right; margin: 1.2rem 0 1rem 1rem; }
 /* The first thing to press looks like it. */
 button.main { background: var(--mint); border-color: var(--mint); color: #06281c; font-weight: 700; }
 /* A visible focus ring for keyboard users. */

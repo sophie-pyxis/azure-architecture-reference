@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 562" width="760" role="img" aria-labelledby="context-t context-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="context-t">Tudo roda em um computador: 0 contas de nuvem, 0 segredos</title>
+<desc id="context-d">Uma pessoa usa os laboratórios, que falam com dois emuladores no mesmo computador e nunca com uma conta de nuvem</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="562" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Tudo roda em um computador: 0 contas de nuvem, 0 segredos</text>
+<g transform="translate(0 54)">
+<rect x="20" y="110" width="720" height="170" rx="16" fill="#a1a1aa" fill-opacity="0.05" stroke="#a1a1aa" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<path d="M380 66L380 155" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(380 155) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M380 66L380 155"/></circle>
+<path d="M490 203L550 203" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(550 203) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M490 203L550 203"/></circle>
+<path d="M270 203L210 203" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(210 203) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M270 203L210 203"/></circle>
+<path d="M380 251L380 360" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(380 360) rotate(90)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M380 251L380 360"/></circle>
+<text x="36" y="134" font-size="13.5" font-weight="700" fill="#a1a1aa" text-anchor="start">Seu computador</text>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="270" y="0" width="220" height="66" rx="12" fill="#14181b"/>
+<rect x="270" y="0" width="220" height="66" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
+<rect x="276" y="10" width="4" height="46" rx="2" fill="#f472b6"/>
+</g>
+<text x="290" y="29" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Leitor</text>
+<text x="290" y="48" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">engenharia ou arquitetura</text>
+<path transform="translate(459 10) scale(.85)" d="M12 4a4 4 0 1 0 .01 0M4 21c0-5 4-7 8-7s8 2 8 7" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="270" y="155" width="220" height="96" rx="12" fill="#14181b"/>
+<rect x="270" y="155" width="220" height="96" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="276" y="165" width="4" height="76" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="290" y="199" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Quatro laboratórios</text>
+<text x="290" y="218" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">quebrar, medir, reparar</text>
+<path transform="translate(459 165) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="550" y="155" width="170" height="96" rx="12" fill="#14181b"/>
+<rect x="550" y="155" width="170" height="96" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="556" y="165" width="4" height="76" rx="2" fill="#fb923c"/>
+</g>
+<text x="570" y="199" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">moto</text>
+<text x="570" y="218" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">protocolos S3 e SQS</text>
+<path transform="translate(689 165) scale(.85)" d="M7 19a4 4 0 0 1-1-8 6 6 0 0 1 12-1 4.500 4.500 0 0 1 0 9z" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="40" y="155" width="170" height="96" rx="12" fill="#14181b"/>
+<rect x="40" y="155" width="170" height="96" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="46" y="165" width="4" height="76" rx="2" fill="#fb923c"/>
+</g>
+<text x="60" y="190.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Azurite</text>
+<text x="60" y="209.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">protocolos Blob e</text>
+<text x="60" y="226.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Queue</text>
+<path transform="translate(179 165) scale(.85)" d="M7 19a4 4 0 0 1-1-8 6 6 0 0 1 12-1 4.500 4.500 0 0 1 0 9z" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="270" y="360" width="220" height="70" rx="12" fill="#14181b"/>
+<rect x="270" y="360" width="220" height="70" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="276" y="370" width="4" height="50" rx="2" fill="#f87171"/>
+</g>
+<text x="290" y="391" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Contas de nuvem</text>
+<text x="290" y="410" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">nunca chamadas</text>
+<path transform="translate(459 370) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387" y="100.5" width="99.49" height="20" rx="6" fill="#0b0d0e"/>
+<text x="436.745" y="115" font-size="13" fill="#f2f4f3" text-anchor="middle">desliga partes</text>
+<rect x="387" y="295.5" width="168" height="20" rx="6" fill="#0b0d0e"/>
+<text x="471" y="310" font-size="13" fill="#f2f4f3" text-anchor="middle">recusado por isolation.py</text>
+</g>
+<line x1="20" y1="508" x2="740" y2="508" stroke="#2a3036"/>
+<text x="20" y="528" font-size="13" fill="#b9c3ca">Contexto (C4, nível 1). Caixas são pessoas e sistemas. Setas mostram quem chama quem. Tracejado: opcional ou</text>
+<text x="20" y="546" font-size="13" fill="#b9c3ca">recusado.</text>
+</svg>

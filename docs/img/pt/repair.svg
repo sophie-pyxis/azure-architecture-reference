@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 664" width="760" role="img" aria-labelledby="repair-t repair-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="repair-t">Reparar a partir da base perde 0 partidas; a partir do cliente, perde 7</title>
+<desc id="repair-d">Quatro ondas trazem a aplicação web de volta: identidade e nomes, banco e fila, API e worker, página e conferência</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="664" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Reparar a partir da base perde 0 partidas; a partir do cliente, perde 7</text>
+<g transform="translate(0 54)">
+<rect x="20" y="0" width="720" height="114" rx="16" fill="#bef264" fill-opacity="0.05" stroke="#bef264" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<rect x="20" y="144" width="720" height="114" rx="16" fill="#38bdf8" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<rect x="20" y="288" width="720" height="114" rx="16" fill="#6ee7b7" fill-opacity="0.05" stroke="#6ee7b7" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<rect x="20" y="432" width="720" height="114" rx="16" fill="#c084fc" fill-opacity="0.05" stroke="#c084fc" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<path d="M205 100L205 180" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(205 180) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M205 100L205 180"/></circle>
+<path d="M555 100L555 180" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(555 180) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M555 100L555 180"/></circle>
+<path d="M205 244L205 324" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(205 324) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M205 244L205 324"/></circle>
+<path d="M555 244L555 324" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(555 324) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M555 244L555 324"/></circle>
+<path d="M205 388L205 468" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(205 468) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M205 388L205 468"/></circle>
+<path d="M555 388L555 468" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(555 468) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.00s" repeatCount="indefinite" path="M555 388L555 468"/></circle>
+<text x="36" y="24" font-size="13.5" font-weight="700" fill="#bef264" text-anchor="start">Onda 1: a base</text>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="60" y="36" width="290" height="64" rx="12" fill="#14181b"/>
+<rect x="60" y="36" width="290" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="66" y="46" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="80" y="64" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Identidade</text>
+<text x="80" y="83" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">quem está chamando?</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="410" y="36" width="290" height="64" rx="12" fill="#14181b"/>
+<rect x="410" y="36" width="290" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="416" y="46" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="430" y="64" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">DNS privado</text>
+<text x="430" y="83" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">onde fica?</text>
+<text x="36" y="168" font-size="13.5" font-weight="700" fill="#38bdf8" text-anchor="start">Onda 2: o guardado</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="60" y="180" width="290" height="64" rx="12" fill="#14181b"/>
+<rect x="60" y="180" width="290" height="64" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="66" y="190" width="4" height="44" rx="2" fill="#38bdf8"/>
+</g>
+<text x="80" y="208" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Banco de dados</text>
+<text x="80" y="227" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">pedidos e outbox</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="410" y="180" width="290" height="64" rx="12" fill="#14181b"/>
+<rect x="410" y="180" width="290" height="64" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="416" y="190" width="4" height="44" rx="2" fill="#38bdf8"/>
+</g>
+<text x="430" y="208" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Fila</text>
+<text x="430" y="227" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">trabalho à espera</text>
+<text x="36" y="312" font-size="13.5" font-weight="700" fill="#6ee7b7" text-anchor="start">Onda 3: os pedidos</text>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="60" y="324" width="290" height="64" rx="12" fill="#14181b"/>
+<rect x="60" y="324" width="290" height="64" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="66" y="334" width="4" height="44" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="80" y="352" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">API</text>
+<text x="80" y="371" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">aceita pedidos</text>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="410" y="324" width="290" height="64" rx="12" fill="#14181b"/>
+<rect x="410" y="324" width="290" height="64" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="416" y="334" width="4" height="44" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="430" y="352" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Worker</text>
+<text x="430" y="371" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">paga o que ficou na fila</text>
+<text x="36" y="456" font-size="13.5" font-weight="700" fill="#c084fc" text-anchor="start">Onda 4: a prova</text>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="60" y="468" width="290" height="64" rx="12" fill="#14181b"/>
+<rect x="60" y="468" width="290" height="64" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="66" y="478" width="4" height="44" rx="2" fill="#c084fc"/>
+</g>
+<text x="80" y="496" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Página</text>
+<text x="80" y="515" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">abre para todos</text>
+<g class="wave" style="animation-delay:3.6s">
+<rect x="410" y="468" width="290" height="64" rx="12" fill="#14181b"/>
+<rect x="410" y="468" width="290" height="64" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="416" y="478" width="4" height="44" rx="2" fill="#c084fc"/>
+</g>
+<text x="430" y="496" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Conferência</text>
+<text x="430" y="515" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">cobranças = pedidos?</text>
+</g>
+<line x1="20" y1="628" x2="740" y2="628" stroke="#2a3036"/>
+<text x="20" y="648" font-size="13" fill="#b9c3ca">Falha e recuperação. Comece no alto. Uma parte só liga quando as de cima já rodam.</text>
+</svg>

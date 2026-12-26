@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 668" width="760" role="img" aria-labelledby="choose-t choose-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="choose-t">Quatro perguntas escolhem a arquitetura; a quinta resposta é não construir nada ainda</title>
+<desc id="choose-d">Quatro perguntas de sim ou não, cada uma com a arquitetura que responde</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="668" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Quatro perguntas escolhem a arquitetura; a quinta resposta é não construir</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">nada ainda</text>
+<g transform="translate(0 78)">
+<path d="M310 32L450 32" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(450 32) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-0.00s" repeatCount="indefinite" path="M310 32L450 32"/></circle>
+<path d="M310 148L450 148" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(450 148) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-0.40s" repeatCount="indefinite" path="M310 148L450 148"/></circle>
+<path d="M175 64L175 116" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 116) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M175 64L175 116"/></circle>
+<path d="M310 264L450 264" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(450 264) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-1.20s" repeatCount="indefinite" path="M310 264L450 264"/></circle>
+<path d="M175 180L175 232" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 232) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M175 180L175 232"/></circle>
+<path d="M310 380L450 380" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(450 380) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.00s" begin="-2.00s" repeatCount="indefinite" path="M310 380L450 380"/></circle>
+<path d="M175 296L175 348" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 348) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.40s" repeatCount="indefinite" path="M175 296L175 348"/></circle>
+<path d="M175 412L175 464" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 464) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.80s" repeatCount="indefinite" path="M175 412L175 464"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="40" y="0" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="0" width="270" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="46" y="10" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="60" y="36.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">As pessoas só leem números?</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="450" y="0" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="450" y="0" width="270" height="64" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="456" y="10" width="4" height="44" rx="2" fill="#facc15"/>
+</g>
+<text x="470" y="28" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">4. Business intelligence</text>
+<text x="470" y="47" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">uma métrica, uma cópia</text>
+<path transform="translate(689 10) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="40" y="116" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="116" width="270" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="46" y="126" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="60" y="152.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Usuários gravam, agora?</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="450" y="116" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="450" y="116" width="270" height="64" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="456" y="126" width="4" height="44" rx="2" fill="#c084fc"/>
+</g>
+<text x="470" y="144" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">3. Aplicação web</text>
+<text x="470" y="163" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">banco, fila, worker</text>
+<path transform="translate(689 126) scale(.85)" d="M3 4h18v16H3zM3 9h18M6 6.5h.01M9 6.5h.01" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="40" y="232" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="232" width="270" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="46" y="242" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="60" y="268.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Um modelo decide?</text>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="450" y="232" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="450" y="232" width="270" height="64" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="456" y="242" width="4" height="44" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="470" y="260" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">2. Machine learning</text>
+<text x="470" y="279" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">primeiro, tabela de escores</text>
+<path transform="translate(689 242) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="40" y="348" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="348" width="270" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="46" y="358" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="60" y="384.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Vários times usam os dados?</text>
+<g class="wave" style="animation-delay:3.6s">
+<rect x="450" y="348" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="450" y="348" width="270" height="64" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="456" y="358" width="4" height="44" rx="2" fill="#38bdf8"/>
+</g>
+<text x="470" y="376" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">1. Plataforma de dados</text>
+<text x="470" y="395" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">um lake, um log</text>
+<path transform="translate(689 358) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:4.05s">
+<rect x="40" y="464" width="270" height="64" rx="12" fill="#14181b"/>
+<rect x="40" y="464" width="270" height="64" rx="12" fill="#a1a1aa" fill-opacity="0.13" stroke="#a1a1aa" stroke-width="1.4"/>
+<rect x="46" y="474" width="4" height="44" rx="2" fill="#a1a1aa"/>
+</g>
+<text x="60" y="492" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Um script e um arquivo</text>
+<text x="60" y="511" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">volte quando doer</text>
+<path transform="translate(279 474) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="363.145" y="7" width="33.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="21.5" font-size="13" fill="#f2f4f3" text-anchor="middle">sim</text>
+<rect x="363.145" y="123" width="33.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="137.5" font-size="13" fill="#f2f4f3" text-anchor="middle">sim</text>
+<rect x="182" y="80" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="199.115" y="94.5" font-size="13" fill="#f2f4f3" text-anchor="middle">não</text>
+<rect x="363.145" y="239" width="33.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="253.5" font-size="13" fill="#f2f4f3" text-anchor="middle">sim</text>
+<rect x="182" y="196" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="199.115" y="210.5" font-size="13" fill="#f2f4f3" text-anchor="middle">não</text>
+<rect x="363.145" y="355" width="33.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="369.5" font-size="13" fill="#f2f4f3" text-anchor="middle">sim</text>
+<rect x="182" y="312" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="199.115" y="326.5" font-size="13" fill="#f2f4f3" text-anchor="middle">não</text>
+<rect x="182" y="428" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="199.115" y="442.5" font-size="13" fill="#f2f4f3" text-anchor="middle">não</text>
+</g>
+<line x1="20" y1="632" x2="740" y2="632" stroke="#2a3036"/>
+<text x="20" y="652" font-size="13" fill="#b9c3ca">Decisão. Comece no alto. Um sim leva ao documento à direita; um não desce para a próxima pergunta.</text>
+</svg>

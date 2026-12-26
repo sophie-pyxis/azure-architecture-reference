@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 328" width="760" role="img" aria-labelledby="outbox-t outbox-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="outbox-t">Pedido e mensagem na mesma transação: 0 pedidos perdidos, contra 60 com envio direto</title>
+<desc id="outbox-d">A tabela orders, com chave única, e a tabela outbox, com a marca de mensagem enviada</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="328" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Pedido e mensagem na mesma transação: 0 pedidos perdidos, contra 60 com</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">envio direto</text>
+<g transform="translate(0 78)">
+<rect x="10" y="0" width="740" height="190" rx="16" fill="#6ee7b7" fill-opacity="0.05" stroke="#6ee7b7" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<path d="M440 92L390 92L390 104L340 104" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(340 104) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M440 92L390 92L390 104L340 104"/></circle>
+<text x="26" y="24" font-size="13.5" font-weight="700" fill="#6ee7b7" text-anchor="start">Um banco, um commit</text>
+<rect x="30" y="34" width="310" height="140" rx="12" fill="#14181b" stroke="#38bdf8" stroke-width="1.4"/>
+<rect class="wave" x="30" y="34" width="310" height="32" rx="12" fill="#38bdf8" fill-opacity="0.2"/>
+<text x="44" y="55" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">orders</text>
+<text x="44" y="87" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">id</text>
+<text x="326" y="87" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">número que o cliente vê</text>
+<text x="44" y="111" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">key</text>
+<text x="326" y="111" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">única: uma por compra</text>
+<text x="44" y="135" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">amount</text>
+<text x="326" y="135" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">centavos inteiros</text>
+<text x="44" y="159" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">paid</text>
+<text x="326" y="159" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">gravado pelo worker</text>
+<rect x="440" y="34" width="290" height="116" rx="12" fill="#14181b" stroke="#bef264" stroke-width="1.4"/>
+<rect class="wave" x="440" y="34" width="290" height="32" rx="12" fill="#bef264" fill-opacity="0.2"/>
+<text x="454" y="55" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">outbox</text>
+<text x="454" y="87" font-size="13" font-weight="700" fill="#bef264" text-anchor="start">id</text>
+<text x="716" y="87" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">ordem de envio</text>
+<text x="454" y="111" font-size="13" font-weight="700" fill="#bef264" text-anchor="start">order_id</text>
+<text x="716" y="111" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">o único conteúdo</text>
+<text x="454" y="135" font-size="13" font-weight="700" fill="#bef264" text-anchor="start">sent</text>
+<text x="716" y="135" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">gravado pelo relay</text>
+</g>
+<line x1="20" y1="292" x2="740" y2="292" stroke="#2a3036"/>
+<text x="20" y="312" font-size="13" fill="#b9c3ca">Modelo de dados. Cada caixa é uma tabela com suas colunas. A seta é a referência da mensagem ao seu pedido.</text>
+</svg>

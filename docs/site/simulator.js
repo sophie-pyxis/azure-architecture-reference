@@ -75,10 +75,25 @@
 
   // Short name, because the simulator has many small parts.
   const $ = (id) => document.getElementById(`sim-${id}`);
-  // The same file that Python reads.
-  const maps = JSON.parse($("data").textContent);
+  // The same map that Python reads, and the visible names in the language of the page.
+  const { maps, labels } = JSON.parse($("data").textContent);
+  // The page exists in two languages, and this script serves both.
+  const portuguese = document.documentElement.lang === "pt-BR";
+  // Both sentences stand side by side, so nobody updates only one.
+  const say = (english, translated) => (portuguese ? translated : english);
   // Words for people instead of words for the code.
-  const WORDS = { ok: "works", degraded: "old or limited", wrong: "healthy but wrong", down: "stopped" };
+  const WORDS = {
+    // The part does its work.
+    ok: say("works", "funciona"),
+    // It answers, but late, with old data, or without new copies.
+    degraded: say("old or limited", "antigo ou limitado"),
+    // The most dangerous state, because it looks good.
+    wrong: say("healthy but wrong", "saudável, mas errado"),
+    // No answer at all.
+    down: say("stopped", "parado"),
+  };
+  // Names in a sentence, joined by the right word.
+  const list = (names) => names.map((one) => labels[one]).join(say(" and ", " e "));
   // The architecture on the screen.
   let name = Object.keys(maps)[0];
   // The parts that the reader switched off.
@@ -133,7 +148,7 @@
         // Name, service and state, each in its own line.
         card.append(...["b", "small", "em"].map((tag) => document.createElement(tag)));
         // The name never changes.
-        card.children[0].textContent = part.name;
+        card.children[0].textContent = labels[part.name];
         // Break or repair, depending on the mode.
         card.addEventListener("click", () => press(part));
         // Next to its neighbours.
@@ -143,7 +158,7 @@
       $("rows").append(row);
     }
     // The name of the publisher differs in each architecture.
-    $("publisher").textContent = `Release a mistake through the ${map.publisher}`;
+    $("publisher").textContent = say("Release a mistake through: ", "Publicar um erro por: ") + labels[map.publisher];
     // The states and the lines.
     draw();
   }
@@ -186,11 +201,11 @@
       // The class carries the colour.
       card.className = `part ${state[part.name]}`;
       // The service of the chosen cloud.
-      card.children[1].textContent = part[cloud];
+      card.children[1].textContent = labels[part[cloud]];
       // The state in words.
       card.children[2].textContent = WORDS[state[part.name]];
       // The tooltip explains what the part is for.
-      card.title = `${part.name}: ${part.role}`;
+      card.title = `${labels[part.name]}: ${labels[part.role]}`;
     }
     // After the words, because they can change the height of a card.
     lines(state);
@@ -206,14 +221,19 @@
     const [down, wrong, old] = [count("down"), count("wrong"), count("degraded")];
     // The size of the architecture.
     const all = maps[name].parts.length;
-    // Nothing is broken.
-    if (!down && !wrong && !old) return $("zone").checked ? `Zone 1 is gone and all ${all} parts work, because each one also runs in two other zones.` : `All ${all} parts work. Switch something off.`;
+    // Nothing is broken, although a zone may be gone.
+    if (!down && !wrong && !old) {
+      // The investment in more zones paid off.
+      if ($("zone").checked) return say(`Zone 1 is gone and all ${all} parts work, because each one also runs in two other zones.`, `A zona 1 caiu e as ${all} partes funcionam, porque cada uma também roda em outras duas zonas.`);
+      // An invitation to start.
+      return say(`All ${all} parts work. Switch something off.`, `As ${all} partes funcionam. Desligue alguma coisa.`);
+    }
     // The size of the damage.
-    const size = `The failure reaches ${down + wrong + old} of ${all} parts: ${down} stopped, ${wrong} healthy but wrong, ${old} old or limited.`;
-    // The advice depends on the kind of damage.
-    const advice = wrong ? " More zones do not help here, and monitors of availability stay green. Roll the release back, then run the wrong parts again from top to bottom." : " Press Repair and bring the parts back.";
-    // Both sentences together.
-    return size + advice;
+    const size = say(`The failure reaches ${down + wrong + old} of ${all} parts: ${down} stopped, ${wrong} healthy but wrong, ${old} old or limited.`, `A falha alcança ${down + wrong + old} de ${all} partes: ${down} paradas, ${wrong} saudáveis mas erradas, ${old} antigas ou limitadas.`);
+    // A mistake needs another repair than an outage.
+    if (wrong) return `${size} ${say("More zones do not help here, and monitors of availability stay green. Roll the release back, then run the wrong parts again from top to bottom.", "Mais zonas não ajudam aqui, e os monitores de disponibilidade seguem verdes. Volte a versão publicada e rode de novo as partes erradas, de cima para baixo.")}`;
+    // An outage needs an order.
+    return `${size} ${say("Press Repair and bring the parts back.", "Clique em Reparar e traga as partes de volta.")}`;
   }
 
   // One click on a card.
@@ -228,7 +248,7 @@
       return;
     }
     // This part does not need a start.
-    if (running.has(part.name)) return draw(`The ${part.name} runs already.`);
+    if (running.has(part.name)) return draw(say(`Already running: ${labels[part.name]}.`, `Já está rodando: ${labels[part.name]}.`));
     // The needs that are still missing.
     const missing = part.needs.filter((need) => !running.has(need));
     // The start fails.
@@ -236,14 +256,16 @@
       // Each failure costs minutes in real life.
       wasted += 1;
       // Say what to start first.
-      return draw(`Wasted start number ${wasted}: the ${part.name} needs the ${missing.join(" and the ")} first.`);
+      return draw(say(`Wasted start number ${wasted}: ${labels[part.name]} first needs ${list(missing)}.`, `Partida perdida número ${wasted}: ${labels[part.name]} precisa antes de ${list(missing)}.`));
     }
     // The part runs and can carry others.
     running.add(part.name);
     // How many are still missing.
     const left = maps[name].parts.length - running.size;
+    // Somebody still waits.
+    if (left) return draw(say(`Running: ${labels[part.name]}. ${left} to go.`, `Rodando: ${labels[part.name]}. Faltam ${left}.`));
     // The best result is always zero.
-    return draw(left ? `The ${part.name} runs. ${left} to go.` : `Everything runs, with ${wasted} wasted start${wasted === 1 ? "" : "s"}. The best order has none.`);
+    return draw(say(`Everything runs. Wasted starts: ${wasted}. The best order has none.`, `Tudo funciona. Partidas perdidas: ${wasted}. A melhor ordem não perde nenhuma.`));
   }
 
   // From breaking to repairing.
@@ -253,13 +275,13 @@
     // Wrong and old parts still run.
     const stopped = maps[name].parts.filter((part) => state[part.name] === "down").length;
     // Without a stopped part there is nothing to start.
-    if (!stopped) return draw("No part is stopped, so there is nothing to start. Switch something off first.");
+    if (!stopped) return draw(say("No part is stopped, so there is nothing to start. Switch something off first.", "Nenhuma parte está parada, então não há o que ligar. Desligue alguma coisa antes."));
     // The parts that survived.
     running = new Set(maps[name].parts.map((part) => part.name).filter((one) => state[one] !== "down"));
     // A new count for a new repair.
     wasted = 0;
     // Tell the reader that the clicks have a new meaning.
-    return draw(`The cause is gone and ${stopped} parts are stopped. Click them in the order in which you would start them.`);
+    return draw(say(`The cause is gone. Parts still stopped: ${stopped}. Click them in the order in which you would start them.`, `A causa foi resolvida. Partes ainda paradas: ${stopped}. Clique nelas na ordem em que você as ligaria.`));
   });
   // For the reader who wants the answer.
   $("order").addEventListener("click", () => {
@@ -270,7 +292,11 @@
     // The same parts from the customer down, as people do under pressure.
     const wrongWay = replay(maps[name], state, [...order].reverse());
     // Nothing to order.
-    draw(order.length ? `${order.join(", then ")}. This order has no wasted start; from the last to the first it has ${wrongWay}.` : "No part is stopped, so there is no order to follow.");
+    if (!order.length) return draw(say("No part is stopped, so there is no order to follow.", "Nenhuma parte está parada, então não há ordem a seguir."));
+    // The names in the language of the page.
+    const path = order.map((one) => labels[one]).join(" → ");
+    // The good order next to the price of the bad one.
+    return draw(say(`${path}. This order wastes no start; from the last to the first, ${wrongWay}.`, `${path}. Essa ordem não perde nenhuma partida; da última para a primeira, ${wrongWay}.`));
   });
 
   // Back to a healthy architecture.
@@ -294,7 +320,7 @@
     // Another architecture starts healthy.
     input.addEventListener("change", () => { name = one; reset(); });
     // The circle comes before the words.
-    label.append(input, ` ${one}`);
+    label.append(input, ` ${labels[one]}`);
     // In the order of the file.
     $("maps").append(label);
   }

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" role="img" aria-labelledby="zones-t zones-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="zones-t">Três zonas para a aplicação salvam 0 requisições; a réplica do banco salva 2.100</title>
+<desc id="zones-d">Barras para três desenhos e duas zonas perdidas</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="470" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Três zonas para a aplicação salvam 0 requisições; a réplica do banco salva</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">2.100</text>
+<g transform="translate(0 78)">
+<text x="20" y="20" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Cai a zona do banco primário</text>
+<text x="20" y="54" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">tudo em uma zona</text>
+<rect class="breathe" x="290" y="38" width="360" height="22" rx="5" fill="#f87171" fill-opacity="0.85"/>
+<text x="658" y="54" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">3.000</text>
+<text x="20" y="88" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">aplicação em três zonas</text>
+<rect class="breathe" x="290" y="72" width="360" height="22" rx="5" fill="#f87171" fill-opacity="0.85"/>
+<text x="658" y="88" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">3.000</text>
+<text x="20" y="122" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">aplicação em três zonas e réplica</text>
+<rect class="breathe" x="290" y="106" width="108" height="22" rx="5" fill="#38bdf8" fill-opacity="0.85"/>
+<text x="406" y="122" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">900</text>
+<text x="20" y="168" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Cai outra zona</text>
+<text x="20" y="202" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">tudo em uma zona</text>
+<rect class="breathe" x="290" y="186" width="2" height="22" rx="5" fill="#fb923c" fill-opacity="0.85"/>
+<text x="300" y="202" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0</text>
+<text x="20" y="236" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">aplicação em três zonas</text>
+<rect class="breathe" x="290" y="220" width="12" height="22" rx="5" fill="#fb923c" fill-opacity="0.85"/>
+<text x="310" y="236" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">100</text>
+<text x="20" y="270" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">aplicação em três zonas e réplica</text>
+<rect class="breathe" x="290" y="254" width="12" height="22" rx="5" fill="#fb923c" fill-opacity="0.85"/>
+<text x="310" y="270" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">100</text>
+<text x="20" y="312" font-size="14" font-weight="400" fill="#f2f4f3" text-anchor="start">Com nova tentativa e a mesma chave, ninguém falha; a maior espera é de 90 segundos.</text>
+</g>
+<line x1="20" y1="416" x2="740" y2="416" stroke="#2a3036"/>
+<text x="20" y="436" font-size="13" fill="#b9c3ca">Gráfico de resultados. Requisições com falha em dez minutos, dez por segundo, zona perdida por cinco minutos.</text>
+<text x="20" y="454" font-size="13" fill="#b9c3ca">Menor é melhor.</text>
+</svg>

@@ -71,10 +71,21 @@ line-length = 120
 # Errors, names, imports, modern syntax, likely bugs, simpler code, useless code and returns.
 select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]
 
-# Three places where a rule does not fit.
+# The formatter puts each argument of a drawing on its own line, and then nobody sees the drawing.
+[tool.ruff.format]
+# One call per box keeps a figure readable as a list of boxes.
+exclude = ["tools/build_docs.py", "tools/drawings.py", "tools/scene.py"]
+
+# Places where a rule of style does not fit.
 [tool.ruff.lint.per-file-ignores]
 # Lines of HTML are harder to read when they are cut inside a tag.
 "tools/page.py" = ["E501"]
+# Sentences and shapes stay in one piece, so that they can be searched.
+"tools/build_docs.py" = ["E501"]
+# One box or arrow per line.
+"tools/drawings.py" = ["E501"]
+# One shape per line.
+"tools/scene.py" = ["E501"]
 # The tools folder is added to the path before the imports.
 "tests/test_*.py" = ["E402"]
 # The version check runs before anything is installed, to give a clear message.

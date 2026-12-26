@@ -1,5 +1,6 @@
 <!doctype html>
 <!--
+  English is in the tags and Portuguese in data-pt; the button at the top switches.
   The page of the web application lab: a shop on the left, its machinery on the right, faults below.
   Who opens it: the reader, at http://127.0.0.1:8130 after `python tasks.py up`.
   What it returns: orders and switches go to app.js, which sends them to server.py.
@@ -16,43 +17,44 @@
 </head>
 <body>
 <main>
-<h1>Break the shop. Every order must be charged once.</h1>
-<p class="lead">Buy something, switch parts off, and compare two numbers: accepted orders and charges. One second here is ten seconds on a cloud.</p>
+<button type="button" id="language" lang="pt-BR">Português</button>
+<h1 data-pt="Quebre a loja. Cada pedido deve ser cobrado uma vez.">Break the shop. Every order must be charged once.</h1>
+<p class="lead" data-pt="Compre algo, desligue partes e compare dois números: pedidos aceitos e cobranças. Um segundo aqui equivale a dez em uma nuvem.">Buy something, switch parts off, and compare two numbers: accepted orders and charges. One second here is ten seconds on a cloud.</p>
 <section aria-labelledby="buy-title">
-<h2 id="buy-title">1. Buy</h2>
+<h2 id="buy-title" data-pt="1. Compre">1. Buy</h2>
 <div class="row">
-<button type="button" id="buy" class="main">Buy for 25.00</button>
-<button type="button" id="twice">Click twice by mistake</button>
-<button type="button" id="ten">Send ten customers</button>
+<button type="button" id="buy" class="main" data-pt="Comprar por 25,00">Buy for 25.00</button>
+<button type="button" id="twice" data-pt="Clicar duas vezes sem querer">Click twice by mistake</button>
+<button type="button" id="ten" data-pt="Enviar dez clientes">Send ten customers</button>
 </div>
-<p id="message" role="status" aria-live="polite">Nothing ordered yet.</p>
+<p id="message" role="status" aria-live="polite" data-pt="Nenhum pedido ainda.">Nothing ordered yet.</p>
 </section>
 <section aria-labelledby="flow-title">
-<h2 id="flow-title">2. Watch</h2>
+<h2 id="flow-title" data-pt="2. Observe">2. Watch</h2>
 <ol class="flow">
-<li id="card-orders"><span>Accepted orders</span><strong id="orders">0</strong><small id="primary">database in zone 1</small></li>
-<li id="card-outbox"><span>Outbox</span><strong id="outbox">0</strong><small>safe in the database</small></li>
-<li id="card-queue"><span>Queue</span><strong id="queue">0</strong><small>waiting for a worker</small></li>
-<li id="card-charges"><span>Charges</span><strong id="charges">0</strong><small id="deaths">no worker died</small></li>
-<li id="card-dead"><span>Dead letters</span><strong id="dead">0</strong><small>waiting for a person</small></li>
+<li id="card-orders"><span data-pt="Pedidos aceitos">Accepted orders</span><strong id="orders">0</strong><small id="primary" data-pt="banco na zona 1">database in zone 1</small></li>
+<li id="card-outbox"><span>Outbox</span><strong id="outbox">0</strong><small data-pt="a salvo no banco">safe in the database</small></li>
+<li id="card-queue"><span data-pt="Fila">Queue</span><strong id="queue">0</strong><small data-pt="à espera de um worker">waiting for a worker</small></li>
+<li id="card-charges"><span data-pt="Cobranças">Charges</span><strong id="charges">0</strong><small id="deaths" data-pt="nenhum worker caiu">no worker died</small></li>
+<li id="card-dead"><span>Dead letters</span><strong id="dead">0</strong><small data-pt="à espera de uma pessoa">waiting for a person</small></li>
 </ol>
-<p id="verdict" class="verdict">No order was charged twice.</p>
+<p id="verdict" class="verdict" data-pt="Nenhum pedido foi cobrado duas vezes.">No order was charged twice.</p>
 </section>
 <section aria-labelledby="fault-title">
-<h2 id="fault-title">3. Break</h2>
+<h2 id="fault-title" data-pt="3. Quebre">3. Break</h2>
 <div class="faults">
-<label><input type="checkbox" data-fault="zone"> <b>Lose zone 1</b><span>The standby becomes primary after 9 seconds. Orders wait and keep their key.</span></label>
-<label><input type="checkbox" data-fault="queue"> <b>Stop the queue</b><span>Orders are still accepted. Messages stay in the outbox.</span></label>
-<label><input type="checkbox" data-fault="worker"> <b>Stop the worker</b><span>Orders are still accepted. Messages stay in the queue.</span></label>
-<label><input type="checkbox" data-fault="payment"> <b>Refuse the payment</b><span>New orders fail ten times and become dead letters.</span></label>
+<label><input type="checkbox" data-fault="zone"> <b data-pt="Perder a zona 1">Lose zone 1</b><span data-pt="A réplica vira o primário após 9 segundos. Os pedidos esperam e mantêm a chave.">The standby becomes primary after 9 seconds. Orders wait and keep their key.</span></label>
+<label><input type="checkbox" data-fault="queue"> <b data-pt="Parar a fila">Stop the queue</b><span data-pt="Pedidos continuam aceitos. As mensagens ficam no outbox.">Orders are still accepted. Messages stay in the outbox.</span></label>
+<label><input type="checkbox" data-fault="worker"> <b data-pt="Parar o worker">Stop the worker</b><span data-pt="Pedidos continuam aceitos. As mensagens ficam na fila.">Orders are still accepted. Messages stay in the queue.</span></label>
+<label><input type="checkbox" data-fault="payment"> <b data-pt="Recusar o pagamento">Refuse the payment</b><span data-pt="Pedidos novos falham dez vezes e viram dead letters.">New orders fail ten times and become dead letters.</span></label>
 </div>
 <div class="row">
-<button type="button" id="crash">Kill the next worker after it charges</button>
-<button type="button" id="redrive">Send the dead letters again</button>
+<button type="button" id="crash" data-pt="Derrubar o próximo worker após a cobrança">Kill the next worker after it charges</button>
+<button type="button" id="redrive" data-pt="Reenviar as dead letters">Send the dead letters again</button>
 </div>
 </section>
 <section aria-labelledby="log-title">
-<h2 id="log-title">What happened</h2>
+<h2 id="log-title" data-pt="O que aconteceu">What happened</h2>
 <ol id="log"></ol>
 </section>
 </main>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 648" width="760" role="img" aria-labelledby="containers-t containers-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="containers-t">The rules know only two ports, so one test keeps 8 of 8 commits on three stores</title>
+<desc id="containers-d">Page and demo call the lab rules, the rules call two ports, and three adapters fill the ports in</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="648" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The rules know only two ports, so one test keeps 8 of 8 commits on three</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">stores</text>
+<g transform="translate(0 78)">
+<path d="M185 70L185 110L305 110L305 150" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(305 150) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.86s" begin="-0.00s" repeatCount="indefinite" path="M185 70L185 110L305 110L305 150"/></circle>
+<path d="M575 70L575 110L455 110L455 150" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(455 150) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.86s" begin="-0.40s" repeatCount="indefinite" path="M575 70L575 110L455 110L455 150"/></circle>
+<path d="M380 230L380 290" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(380 290) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M380 230L380 290"/></circle>
+<path d="M290 360L290 395L130 395L130 430" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(130 430) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="3.29s" begin="-1.20s" repeatCount="indefinite" path="M290 360L290 395L130 395L130 430"/></circle>
+<path d="M380 360L380 430" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(380 430) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M380 360L380 430"/></circle>
+<path d="M470 360L470 395L630 395L630 430" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(630 430) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="3.29s" begin="-2.00s" repeatCount="indefinite" path="M470 360L470 395L630 395L630 430"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="60" y="0" width="250" height="70" rx="12" fill="#14181b"/>
+<rect x="60" y="0" width="250" height="70" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="66" y="10" width="4" height="50" rx="2" fill="#c084fc"/>
+</g>
+<text x="80" y="31" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Web lab</text>
+<text x="80" y="50" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">server.py and app.js</text>
+<path transform="translate(279 10) scale(.85)" d="M3 4h18v16H3zM3 9h18M6 6.5h.01M9 6.5h.01" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="450" y="0" width="250" height="70" rx="12" fill="#14181b"/>
+<rect x="450" y="0" width="250" height="70" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="456" y="10" width="4" height="50" rx="2" fill="#c084fc"/>
+</g>
+<text x="470" y="31" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Demo</text>
+<text x="470" y="50" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">demo.py writes results.json</text>
+<path transform="translate(669 10) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="230" y="150" width="300" height="80" rx="12" fill="#14181b"/>
+<rect x="230" y="150" width="300" height="80" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="236" y="160" width="4" height="60" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="250" y="186" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Rules of the labs</text>
+<text x="250" y="205" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">lab_data, lab_ml, lab_web, lab_bi</text>
+<path transform="translate(499 160) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="230" y="290" width="300" height="70" rx="12" fill="#14181b"/>
+<rect x="230" y="290" width="300" height="70" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="236" y="300" width="4" height="50" rx="2" fill="#bef264"/>
+</g>
+<text x="250" y="321" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Two ports</text>
+<text x="250" y="340" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">object store and queue</text>
+<path transform="translate(499 300) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="20" y="430" width="220" height="80" rx="12" fill="#14181b"/>
+<rect x="20" y="430" width="220" height="80" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="26" y="440" width="4" height="60" rx="2" fill="#38bdf8"/>
+</g>
+<text x="40" y="457.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">standins.py</text>
+<text x="40" y="476.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">memory, with a switch to</text>
+<text x="40" y="493.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">break it</text>
+<path transform="translate(209 440) scale(.85)" d="M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="270" y="430" width="220" height="80" rx="12" fill="#14181b"/>
+<rect x="270" y="430" width="220" height="80" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="276" y="440" width="4" height="60" rx="2" fill="#fb923c"/>
+</g>
+<text x="290" y="466" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">aws.py</text>
+<text x="290" y="485" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">S3 and SQS, tested on moto</text>
+<path transform="translate(459 440) scale(.85)" d="M7 19a4 4 0 0 1-1-8 6 6 0 0 1 12-1 4.500 4.500 0 0 1 0 9z" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="520" y="430" width="220" height="80" rx="12" fill="#14181b"/>
+<rect x="520" y="430" width="220" height="80" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="526" y="440" width="4" height="60" rx="2" fill="#fb923c"/>
+</g>
+<text x="540" y="457.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">azure.py</text>
+<text x="540" y="476.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Blob and Queue, tested on</text>
+<text x="540" y="493.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Azurite</text>
+<path transform="translate(709 440) scale(.85)" d="M7 19a4 4 0 0 1-1-8 6 6 0 0 1 12-1 4.500 4.500 0 0 1 0 9z" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="198.505" y="85" width="92.99" height="20" rx="6" fill="#0b0d0e"/>
+<text x="245" y="99.5" font-size="13" fill="#f2f4f3" text-anchor="middle">orders, faults</text>
+<rect x="471.755" y="85" width="86.49" height="20" rx="6" fill="#0b0d0e"/>
+<text x="515" y="99.5" font-size="13" fill="#f2f4f3" text-anchor="middle">experiments</text>
+<rect x="387" y="250" width="149.02" height="20" rx="6" fill="#0b0d0e"/>
+<text x="461.51" y="264.5" font-size="13" fill="#f2f4f3" text-anchor="middle">put_if_absent, receive</text>
+</g>
+<line x1="20" y1="612" x2="740" y2="612" stroke="#2a3036"/>
+<text x="20" y="632" font-size="13" fill="#b9c3ca">Containers (C4, level 2). Arrows show who calls whom. The rules never import a library of a cloud.</text>
+</svg>

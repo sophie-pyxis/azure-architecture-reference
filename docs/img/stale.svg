@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" role="img" aria-labelledby="stale-t stale-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="stale-t">The night table is wrong for 34 of 10,000 customers when 1% act today, and for 1,652 when 50% do</title>
+<desc id="stale-d">Bars for four shares of active customers</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="290" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The night table is wrong for 34 of 10,000 customers when 1% act today, and for</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">1,652 when 50% do</text>
+<g transform="translate(0 78)">
+<text x="20" y="22" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">0% act during the day</text>
+<rect class="breathe" x="230" y="6" width="2" height="22" rx="5" fill="#6ee7b7" fill-opacity="0.85"/>
+<text x="240" y="22" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0</text>
+<text x="20" y="56" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">1% act during the day</text>
+<rect class="breathe" x="230" y="40" width="8.64407" height="22" rx="5" fill="#6ee7b7" fill-opacity="0.85"/>
+<text x="246.644" y="56" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">34</text>
+<text x="20" y="90" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">10% act during the day</text>
+<rect class="breathe" x="230" y="74" width="88.4746" height="22" rx="5" fill="#6ee7b7" fill-opacity="0.85"/>
+<text x="326.475" y="90" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">348</text>
+<text x="20" y="124" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">50% act during the day</text>
+<rect class="breathe" x="230" y="108" width="420" height="22" rx="5" fill="#6ee7b7" fill-opacity="0.85"/>
+<text x="658" y="124" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">1,652</text>
+</g>
+<line x1="20" y1="236" x2="740" y2="236" stroke="#2a3036"/>
+<text x="20" y="256" font-size="13" fill="#b9c3ca">Chart of results. Each bar counts the decisions that fresh facts would change. This number decides about the</text>
+<text x="20" y="274" font-size="13" fill="#b9c3ca">endpoint.</text>
+</svg>
