@@ -8,7 +8,7 @@ on:
   pull_request:
 # The job only reads the code, so a stolen token could not write.
 permissions: { contents: read }
-# Two jobs run side by side.
+# Three jobs run side by side.
 jobs:
   # Lint and tests on every system that the README promises.
   check:
@@ -34,6 +34,24 @@ jobs:
       - run: python tasks.py lint
       # All tests, offline.
       - run: python tasks.py test
+  # The Azure adapters need Azurite, which comes from npm and not from pip.
+  azurite:
+    # One system is enough, because the adapters contain no code for a system.
+    runs-on: ubuntu-latest
+    # A stuck emulator must not block the queue for hours.
+    timeout-minutes: 15
+    # The steps in order.
+    steps:
+      # The code of this repository.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 of the official action
+      # The newest Python that the README promises.
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0 of the official action
+        # The same value as in the matrix above.
+        with: { python-version: "3.15", allow-prereleases: true }
+      # A fixed version, and no scripts of packages during the installation.
+      - run: npm install --global --ignore-scripts azurite@3.38.0
+      # The same contract as for memory and for the AWS protocol.
+      - run: python tasks.py test tests/test_adapters.py
   # Looks for keys and passwords in the whole history.
   secrets:
     # The scanner needs Linux only.
