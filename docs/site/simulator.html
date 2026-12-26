@@ -1,0 +1,69 @@
+<!-- The simulator: switch parts off, see the reach of the failure, then bring the parts back in a good order. -->
+<!-- Who loads it: tools/page.py puts it in the page. The map comes from src/archlab/maps.json; simulator.js does the rest. -->
+<style>
+/* The board takes the whole width, because the map needs it. */
+.sim { background: var(--panel); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.2rem; }
+/* Choices stand side by side and wrap on a phone. */
+.sim fieldset { border: 0; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center; }
+/* The name of a group is part of the line. */
+.sim legend { color: var(--soft); padding: 0 0 .3rem; }
+/* The whole label reacts to a finger. */
+.sim label { cursor: pointer; min-height: 2.2rem; display: inline-flex; gap: .45rem; align-items: center; }
+/* The lines are drawn behind the cards. */
+.board { position: relative; margin: 1.2rem 0; }
+/* The drawing covers the board and never takes a click. */
+.board svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+/* A line shows that one part needs another. */
+.board line { stroke: #5a6b78; stroke-width: 2; }
+/* A softer need has a broken line. */
+.board line.uses { stroke-dasharray: 5 6; }
+/* The failure travels along this line. */
+.board line.hit { stroke: var(--rose, #fda4af); stroke-width: 3; }
+/* One row per depth: what stands on nothing is at the top. */
+.depth { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-bottom: 2.4rem; }
+/* The last row needs no space below. */
+.depth:last-child { margin-bottom: 0; }
+/* Each part is a button. */
+.part { width: 10.6rem; text-align: left; line-height: 1.35; background: #0f1f1a; border: 2px solid #6ee7b7; border-radius: .9rem; transition: background .3s, border-color .3s; }
+/* The name stands out from the service. */
+.part b, .part small, .part em { display: block; }
+/* The service of the chosen cloud. */
+.part small { color: var(--soft); min-height: 2.6em; font-size: .85rem; }
+/* The state in words, for readers who cannot use the colour. */
+.part em { font-style: normal; font-weight: 700; color: #6ee7b7; font-size: .95rem; }
+/* Old, late, or without new copies. */
+.part.degraded { background: #2a230d; border-color: #fcd34d; }
+/* The same colour for the word. */
+.part.degraded em { color: #fcd34d; }
+/* Healthy and wrong: another colour, because it needs another repair. */
+.part.wrong { background: #221836; border-color: #c4b5fd; }
+/* The same colour for the word. */
+.part.wrong em { color: #c4b5fd; }
+/* No answer. */
+.part.down { background: #1a1214; border-color: #fda4af; border-style: dashed; }
+/* The same colour for the word. */
+.part.down em { color: #fda4af; }
+/* The result in one or two sentences. */
+.sim .answer { min-height: 5.2rem; margin: 0 0 1rem; padding: .9rem 1.1rem; background: #12241d; border: 1px solid var(--mint); border-radius: 1rem; }
+</style>
+<p>Click a part to switch it off. Then press <b>Repair</b> and start the parts again yourself: every start whose needs are still missing is wasted.</p>
+<div class="sim">
+<fieldset><legend>Architecture</legend><span id="sim-maps"></span></fieldset>
+<fieldset><legend>Service names</legend>
+<label><input type="radio" name="sim-cloud" value="azure" checked> Azure</label>
+<label><input type="radio" name="sim-cloud" value="aws"> AWS</label>
+<label><input type="radio" name="sim-cloud" value="gcp"> Google Cloud</label>
+</fieldset>
+<fieldset><legend>Failures</legend>
+<label><input type="checkbox" id="sim-zone"> Lose zone 1</label>
+<label><input type="checkbox" id="sim-spread"> Run every part in three zones</label>
+<label><input type="checkbox" id="sim-wrong"> <span id="sim-publisher">Release a mistake</span></label>
+</fieldset>
+<div class="board" id="sim-board"><svg aria-hidden="true" id="sim-lines"></svg><div id="sim-rows"></div></div>
+<p class="answer" id="sim-answer" role="status" aria-live="polite"></p>
+<button type="button" id="sim-repair">Repair</button>
+<button type="button" id="sim-order">Show a good order</button>
+<button type="button" id="sim-reset">Start again</button>
+</div>
+<script type="application/json" id="sim-data">@MAPS@</script>
+<noscript>The simulator needs JavaScript. The table under Results shows the same numbers.</noscript>
