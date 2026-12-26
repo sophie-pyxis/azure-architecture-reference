@@ -8,6 +8,8 @@ Quatro arquiteturas na Azure, cada uma em um pequeno laboratório que você pode
 
 > **Material de mentoria** de Sophie Pyxis para pessoas de engenharia e arquitetura que transitam entre nuvens. Tenho mais de 12 anos na área de dados, incluindo pesquisa, e já liderei e contratei times de dados.
 
+> **Por que este repositório foi refeito.** Ele substitui uma versão anterior minha. Em 2026, refiz a arquitetura, o código, os testes e a documentação com os padrões que aprendi na prática e que hoje ensino em mentorias. O resultado é um case para estudar, apresentar e discutir.
+
 **[Abra a página interativa](https://sophie-pyxis.github.io/azure-architecture-reference/pt/)**: desligue uma zona, uma fila ou um banco, veja até onde a falha chega e traga as partes de volta na ordem certa. Sem instalar nada.
 
 ## O problema em um minuto

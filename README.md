@@ -8,6 +8,8 @@ Four architectures on Azure, each as a small lab that you can break on purpose. 
 
 > **Mentoring material** by Sophie Pyxis for engineers and architects who move between clouds. I have 12+ years in data, including research, and have led and hired data teams.
 
+> **Why this repository was rebuilt.** It replaces an earlier version of mine. In 2026 I rebuilt the architecture, code, tests and documentation with the standards I learned in practice and now teach as a mentor. The result is a case to study, present and discuss.
+
 **[Open the interactive page](https://sophie-pyxis.github.io/azure-architecture-reference/)**: switch a zone, a queue or a database off, see how far the failure reaches, and bring the parts back in the right order. No installation.
 
 ## The problem in one minute
