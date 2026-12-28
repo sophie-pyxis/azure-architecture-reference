@@ -6,6 +6,13 @@
 
 Quatro arquiteturas na Azure, cada uma em um pequeno laboratório que você pode quebrar de propósito. Cada laboratório traz a decisão que importa, a opção recusada, a diferença medida e os serviços equivalentes na AWS e no Google Cloud.
 
+<!-- portfolio:top -->
+[![Página interativa](https://img.shields.io/badge/P%C3%A1gina%20interativa-14181b?style=for-the-badge&logo=html5&logoColor=b8f5d0)](https://sophie-pyxis.github.io/azure-architecture-reference/pt/)
+[![In English](https://img.shields.io/badge/In%20English-14181b?style=for-the-badge&logo=googletranslate&logoColor=8fd3ff)](https://sophie-pyxis.github.io/azure-architecture-reference/)
+[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/azure-architecture-reference/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=14181b)](https://github.com/sophie-pyxis/azure-architecture-reference/actions/workflows/ci.yml)
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a%20MIT-14181b?style=for-the-badge)](LICENSE)
+<!-- /portfolio:top -->
+
 > **Material de mentoria** de Sophie Pyxis para pessoas de engenharia e arquitetura que transitam entre nuvens. Tenho mais de 12 anos na área de dados, incluindo pesquisa, e já liderei e contratei times de dados.
 
 > **Por que este repositório foi refeito.** Ele substitui uma versão anterior minha. Em 2026, refiz a arquitetura, o código, os testes e a documentação com os padrões que aprendi na prática e que hoje ensino em mentorias. O resultado é um case para estudar, apresentar e discutir.
@@ -118,6 +125,18 @@ Conferido na documentação oficial em 25 de dezembro de 2026:
 5. [`aws.py`](src/archlab/aws.py), [`azure.py`](src/archlab/azure.py) e [`isolation.py`](src/archlab/isolation.py): protocolos reais, e por que nenhuma conta real fica ao alcance.
 
 Mais: [arquitetura](docs/pt-BR/architecture.md), [guia de mentoria](docs/pt-BR/mentoring.md) para seniores, principal engineers e principal architects, e [fontes](docs/pt-BR/references.md).
+
+<!-- portfolio:bottom -->
+## Mais deste portfólio
+
+<table><tr>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-beverage-sales-lakehouse/main/docs/img/pt/hero.svg" width="100%" alt="Garrafas passam por um portal iluminado e saem por três faixas ao lado de um lago"></a><br><b><a href="https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/README.pt-BR.md">Lakehouse de vendas de bebidas</a></b></td>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/adr_hub/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/sophie-pyxis/adr_hub/main/docs/img/pt/hero.svg" width="100%" alt="À noite, um observatório ilumina a única ficha em vigor, acima de uma parede de gavetas"></a><br><b><a href="https://github.com/sophie-pyxis/adr_hub/blob/main/README.pt-BR.md">ADR Hub</a></b></td>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-ml-scoring-api/main/docs/img/pt/hero.svg" width="100%" alt="Três cartas iguais voam até um mostrador aceso e sai um único selo"></a><br><b><a href="https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/README.pt-BR.md">API de escore de crédito</a></b></td>
+</tr></table>
+
+[Todos os projetos](https://github.com/sophie-pyxis/sophie-pyxis/blob/main/README.pt-BR.md#projetos-em-destaque) · [Site](https://sophie-pyxis.github.io/?lang=pt) · [LinkedIn](https://www.linkedin.com/in/sophie-pyxis/) · [Artigos](https://dev.to/sophie-pyxis)
+<!-- /portfolio:bottom -->
 
 ## Licença
 
