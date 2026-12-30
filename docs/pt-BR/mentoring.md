@@ -60,3 +60,20 @@ Mostre o gráfico da [aplicação web](03-web-application.md): três zonas para 
 
 **6. Exercício.** Pegue um diagrama real seu. Marque dependências fortes, dependências fracas, partes em uma só zona e a parte que pode publicar um erro para todas as outras. Escreva a ordem do reparo.
 *Boa resposta:* cabe em uma página, tem uma pessoa ao lado de cada parte e já foi ensaiada uma vez.
+
+## A mesma ideia em outros repositórios
+
+Leia as duas decisões lado a lado. A ideia é a mesma, e os motivos não.
+
+| Ideia | Aqui | Lá |
+|---|---|---|
+| Os leitores mudam com uma só gravação | [0003](adr/0003-table-log-with-conditional-write.md) | [Lakehouse de bebidas: escrever, auditar, publicar](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/docs/pt-BR/adr/0005-write-audit-publish.md) |
+| Repetir tem um só efeito | [0005](adr/0005-outbox-key-and-delivery-limit.md) | [Escore de crédito: uma chave pertence a um cliente](https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/docs/pt-BR/adr/0006-keys-belong-to-a-client.md) |
+| A regra não conhece banco nem nuvem | [0002](adr/0002-ports-and-local-emulators.md) | [Escore de crédito: regras separadas dos adaptadores](https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/docs/pt-BR/adr/0005-rules-apart-from-adapters.md) |
+| Uma palavra, um sentido | [0007](adr/0007-one-definition-and-a-dated-copy.md) | [SOPA: uma palavra, um sentido](https://github.com/sophie-pyxis/sopa-ontology-graph/blob/main/docs/pt/charter.md#p3-uma-palavra-um-sentido) |
+
+**Compare.** Os laboratórios calculam o escore em lote primeiro, e o caso do escore de crédito responde na hora. Que pergunta do negócio faria você passar de um para o outro?
+
+Que nível cada decisão teria na sua empresa, e quem aprovaria? O [guia de decisão](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/decision-guide.md) do ADR Hub ajuda a responder.
+
+O curso gratuito [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/pt/#casos) mostra as aulas que usam este repositório.

@@ -60,3 +60,20 @@ Show the chart of the [web application](03-web-application.md): three zones for 
 
 **6. Exercise.** Take one real diagram of yours. Mark hard needs, soft needs, parts in one zone, and the part that can publish a mistake to all others. Write the order of repair.
 *Good answer:* fits on one page, has a person beside each part, and was tried once.
+
+## The same idea in other repositories
+
+Read the two decisions side by side. The idea is the same, and the reasons are not.
+
+| Idea | Here | There |
+|---|---|---|
+| Readers move with one write | [0003](adr/0003-table-log-with-conditional-write.md) | [Beverage lakehouse: write, audit, publish](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/docs/adr/0005-write-audit-publish.md) |
+| A retry has one effect | [0005](adr/0005-outbox-key-and-delivery-limit.md) | [Credit score: a key belongs to one client](https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/docs/adr/0006-keys-belong-to-a-client.md) |
+| Rules know no database and no cloud | [0002](adr/0002-ports-and-local-emulators.md) | [Credit score: rules apart from adapters](https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/docs/adr/0005-rules-apart-from-adapters.md) |
+| One word, one meaning | [0007](adr/0007-one-definition-and-a-dated-copy.md) | [SOPA: one word, one meaning](https://github.com/sophie-pyxis/sopa-ontology-graph/blob/main/charter/principles/P3-one-meaning.md) |
+
+**Compare.** The labs score customers in batch first, and the credit score answers at once. Which question from the business would make you move from one to the other?
+
+Which level would each decision have in your company, and who would approve it? The [decision guide](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/decision-guide.md) of ADR Hub helps you to answer.
+
+The free course [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/#casos) lists the lessons that use this repository.

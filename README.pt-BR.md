@@ -124,7 +124,7 @@ Conferido na documentação oficial em 25 de dezembro de 2026:
 4. [`zones.py`](src/archlab/zones.py) e [`topology.py`](src/archlab/topology.py): a perda de uma zona e a ordem do reparo.
 5. [`aws.py`](src/archlab/aws.py), [`azure.py`](src/archlab/azure.py) e [`isolation.py`](src/archlab/isolation.py): protocolos reais, e por que nenhuma conta real fica ao alcance.
 
-Mais: [arquitetura](docs/pt-BR/architecture.md), [guia de mentoria](docs/pt-BR/mentoring.md) para seniores, principal engineers e principal architects, e [fontes](docs/pt-BR/references.md).
+Mais: [arquitetura](docs/pt-BR/architecture.md), [guia de mentoria](docs/pt-BR/mentoring.md) (com as mesmas ideias em outros repositórios) para seniores, principal engineers e principal architects, e [fontes](docs/pt-BR/references.md).
 
 <!-- portfolio:bottom -->
 ## Mais deste portfólio
